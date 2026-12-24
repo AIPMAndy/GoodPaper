@@ -11,9 +11,13 @@
 - [CONTRIBUTING.md](https://github.com/AIPMAndy/GoodPaper/blob/main/CONTRIBUTING.md): 贡献指南
 - [docs/index.html](https://github.com/AIPMAndy/GoodPaper/blob/main/docs/index.html): 产品页源码
 
-## Website
+## 使用与限制
 
-- [GitHub Pages](https://aipmandy.github.io/GoodPaper/): 在线版（GitHub Pages）
+- [功能演示](https://aipmandy.github.io/GoodPaper/): 网页使用示例数据，不接收论文上传。
+- [本机安装](https://aipmandy.github.io/GoodPaper/#install): 在自己的电脑上启动本地服务，用 DOCX 模板核对格式。
+- [检查与排版](https://aipmandy.github.io/GoodPaper/#how): 先用短文档核对模板，再检查原文并生成副本。
+- [人工复核](https://aipmandy.github.io/GoodPaper/#limits): 公式、页码、三线表和参考文献仍需依照学校或期刊要求复查。
+- [常见问题](https://aipmandy.github.io/GoodPaper/#faq): 模板差异、PDF 和引用检查范围。
 
 ## Optional
 

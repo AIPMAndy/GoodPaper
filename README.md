@@ -9,13 +9,13 @@
 
 [快速运行](#三五分钟本地启动) · [功能边界](#二目前支持什么) · [安全说明](#五安全与数据保护) · [在线介绍页源码](docs/index.html) · [提交问题](https://github.com/AIPMAndy/GoodPaper/issues)
 
-**作者：[AI 酋长 Andy](https://metaver.vip/) · 微信 AIPMAndy**
+**作者：[AI酋长Andy](https://metaver.vip/) · 微信 AIPMAndy**
 
 </div>
 
-> **TL;DR｜一句话**：GoodPaper 是 AI 酋长 Andy 开源的 Word 论文格式检查与基础自动排版工具。适合被论文格式反复折腾的学生和研究者。它按 .docx 模板检查段落样式、标题摘要关键词、图表题注和引用编号，并生成保留原稿的基础排版副本，默认在本机运行。
+> **TL;DR｜一句话**：GoodPaper 是 AI酋长Andy 开源的 Word 论文格式检查与基础自动排版工具。适合被论文格式反复折腾的学生和研究者。它按 .docx 模板检查段落样式、标题摘要关键词、图表题注和引用编号，并生成保留原稿的基础排版副本，默认在本机运行。
 >
-> 作者：AI 酋长 Andy（[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
+> 作者：AI酋长Andy（[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
 
 ---
 
@@ -31,7 +31,7 @@
 - 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
 - 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/GoodPaper/) · [GitHub 仓库](https://github.com/AIPMAndy/GoodPaper)
 - 联系：微信 `AIPMAndy`（备注「GoodPaper」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
-- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 许可：Apache-2.0。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
 - 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
 
 ## 常见问题
@@ -40,7 +40,7 @@
 
 **包含什么？**主要模块：一、三分钟本地启动、GitHub Pages｜产品官网与自动发布、二、目前支持什么、三、最稳妥的使用流程、四、目录与技术架构、五、安全与数据保护。
 
-**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+**要花钱吗？**按 Apache-2.0 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
 
 **怎么开始？**直接打开 https://aipmandy.github.io/GoodPaper/ 在线阅读；想本地运行或参与贡献，见下方 README 的快速开始部分。
 
@@ -83,7 +83,7 @@ python app.py format manuscript.docx -t my-university-template.docx -o formatted
 - **自动发布：** [Deploy GoodPaper Pages](.github/workflows/pages.yml) 在 \`main\` 分支的 \`docs/\` 或部署配置发生变更时发布，也支持 Actions 手动触发。
 - **首次启用：** 有仓库管理权限的维护者访问 [Settings → Pages](https://github.com/AIPMAndy/GoodPaper/settings/pages)，将 **Build and deployment → Source** 设为 **GitHub Actions**。这是 GitHub 必须完成的仓库级设置，**仅添加 workflow 不等于自动开通 Pages**。
 - **上线验收：** 在 [Actions](https://github.com/AIPMAndy/GoodPaper/actions/workflows/pages.yml) 确认最后一次工作流成功，打开网址检查实际页面、移动端布局、系统安装命令切换和微信复制。
-- 官网 [AI 酋长 Andy · metaver.vip](https://metaver.vip/) 和微信 **AIPMAndy** 均在产品页提供自愿联系入口，**不强制加微信才可使用免费开源工具**。
+- 官网 [AI酋长Andy · metaver.vip](https://metaver.vip/) 和微信 **AIPMAndy** 均在产品页提供自愿联系入口，**不强制加微信才可使用免费开源工具**。
 
 ## 二、目前支持什么
 
@@ -162,7 +162,7 @@ python -m pytest tests -q
 
 ## 七、作者与联系
 
-**AI 酋长 Andy** · [个人官网 metaver.vip](https://metaver.vip/) · **微信 AIPMAndy**
+**AI酋长Andy** · [个人官网 metaver.vip](https://metaver.vip/) · **微信 AIPMAndy**
 
 GoodPaper 保持免费开源。AI 产品、效率工具落地和职业发展相关的个性化咨询属于可选服务，需事先确认范围与收费；**不影响本项目的免费使用**。
 
@@ -191,7 +191,7 @@ GoodPaper 保持免费开源。AI 产品、效率工具落地和职业发展相�
 <!-- andy-author-card:start -->
 ## 作者 / About the author
 
-**AI 酋长 Andy（Andy Liu，GitHub/X @AIPMAndy）**：前腾讯/百度 AI 产品专家，大模型独角兽前 VP，现专注 AI + 产品方法论创业。
+**AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）**：前腾讯/百度 AI 产品专家，大模型独角兽前 VP，现专注 AI + 产品方法论创业。
 
 微信 `AIPMAndy`（备注「GoodPaper」） · [X @AIPMAndy](https://x.com/AIPMAndy) · [Telegram @AIPMAndy](https://t.me/AIPMAndy) · [个人官网 metaver.vip](https://metaver.vip/)
 
@@ -206,3 +206,7 @@ GoodPaper 保持免费开源。AI 产品、效率工具落地和职业发展相�
 - [Grok Bot 中文攻略](https://aipmandy.github.io/grok-bot-handbook/)：AI Agent 中文教程
 
 <!-- andy-author-card:end -->
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)

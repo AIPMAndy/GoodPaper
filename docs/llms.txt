@@ -4,6 +4,20 @@
 
 作者：AI酋长Andy（GitHub https://github.com/AIPMAndy ，X https://x.com/AIPMAndy ，个人网站 https://metaver.vip/ ）
 
+## 只读检索 · 三份各 18 MiB 的 DOCX 能一次提交给本机工具吗？
+
+不能。三份共 54 MiB，已超过单次请求 50 MiB 的上限。本机工具每批最多 10 份，每份不超过 20 MiB。请求还包含表单数据，分批时要留出余量。网页仅演示，不接收论文。
+
+- [机器可读使用说明](https://aipmandy.github.io/GoodPaper/guide.json) · [打开示例](https://aipmandy.github.io/GoodPaper/#features) · [读取示例依据](https://aipmandy.github.io/GoodPaper/guide.json)
+- 输入示例 `{"extension": ".docx", "sizesMiB": [18, 18, 18]}`。extension 表示本地工具支持 .docx。sizesMiB 表示按实际字节计算，每 MiB 为 1,048,576 字节。示例仅做算术预检。
+- 匹配 `limits`。示例结果 `{"maxFiles": 10, "maxFileBytes": 20971520, "maxRequestBytes": 52428800, "sumMiB": 54, "fits": false}`。
+- 单文件超限请先调整文件。整批超限请拆分。 PDF 与旧版 .doc 不作为 DOCX 输入。 大小未超限不保证格式有效。模板、图表和最终版面需人工复核。
+- 无需提交任何论文。正式处理仅在自己的电脑上运行，保留原稿，检查副本。
+- 2026-12-29 对照项目说明和公开源码中的 MAX_FILES、MAX_FILE_BYTES、MAX_REQUEST_BYTES。未上传或处理文件。
+- 依据　[输入限制源码](https://github.com/AIPMAndy/GoodPaper/blob/main/goodpaper_mvp/upload_guard.py) · [使用说明](https://github.com/AIPMAndy/GoodPaper/blob/main/README.md) · [本地运行](https://aipmandy.github.io/GoodPaper/#install)
+
+只读取公开页面和静态资料即可，无需登录、上传文件或提交申请。示例输入用于筛选或复算，不存在提交接口。
+
 ## Docs
 
 - [README](https://github.com/AIPMAndy/GoodPaper/blob/main/README.md): 项目说明（中文）

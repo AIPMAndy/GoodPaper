@@ -131,6 +131,17 @@ summary{min-height:44px;padding-block:9px}
   .copy p,.copy small{text-wrap:balance}
 }
 </style>
+<link rel="describedby" type="application/json" href="guide.json" title="只读检索说明 · Read-only guide">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPageElement","@id":"https://aipmandy.github.io/GoodPaper/#quick-answer","url":"https://aipmandy.github.io/GoodPaper/#quick-answer","name":"三份各 18 MiB 的 DOCX 能一次提交给本机工具吗？","text":"不能。三份共 54 MiB，已超过单次请求 50 MiB 的上限。本机工具每批最多 10 份，每份不超过 20 MiB。请求还包含表单数据，分批时要留出余量。网页仅演示，不接收论文。","inLanguage":"zh-CN","citation":["https://github.com/AIPMAndy/GoodPaper/blob/main/goodpaper_mvp/upload_guard.py","https://github.com/AIPMAndy/GoodPaper/blob/main/README.md","https://aipmandy.github.io/GoodPaper/#install"]}</script>
+<style>
+#quick-answer{color:#202c46;background:#eef4ff;border-left:4px solid #1342a9;margin:28px 0;padding:20px clamp(16px,2.5vw,28px);text-align:left;scroll-margin-top:18px;overflow-wrap:anywhere;min-width:0}
+#quick-answer h2{color:#202c46;font-size:clamp(19px,1.55vw,23px);line-height:1.38;letter-spacing:-.025em;margin:0 0 8px;font-weight:700}
+#quick-answer p{font-size:16px;line-height:1.7;margin:0;max-width:78ch;color:#202c46}
+#quick-answer .guide-links{display:flex;gap:0 22px;flex-wrap:wrap;padding-top:8px}
+#quick-answer a{font-size:14px;line-height:1.4;font-weight:600;display:inline-flex;align-items:center;min-height:44px;color:#1342a9;text-decoration:underline;text-underline-offset:.22em}
+#quick-answer a:focus-visible{outline:3px solid #1342a9;outline-offset:3px}
+@media (scripting:none){#language,button[data-copy],.controls [role=group],.terminal [role=group],#copyInstall{display:none}}
+</style>
 </head>
 <body>
 <a href="#main" class="skip"><span data-en="Skip to content">跳到正文</span></a>
@@ -163,7 +174,12 @@ summary{min-height:44px;padding-block:9px}
 <div class="columns">
 <article><span>01</span><h3><span data-en="Paragraph styles">段落样式</span></h3><p><span data-en="Use a DOCX template to check headings, abstracts, keywords and captions, and flag some citation numbering issues.">按 DOCX 模板核对标题、摘要、关键词和题注，定位部分样式差异和引用编号问题。</span></p></article>
 <article><span>02</span><h3><span data-en="Formatted copy">排版副本</span></h3><p><span data-en="Apply template styles to supported paragraphs in a new DOCX. Check equations, numbering and layout by hand.">把部分段落映射到模板样式，生成新的 DOCX。复杂公式、编号与布局需要人工复查。</span></p></article>
-<article><span>03</span><h3><span data-en="Batch reports">批量报告</span></h3><p><span data-en="Check up to 10 documents at once, each up to 20 MiB. Export results as JSON or CSV.">一次检查最多 10 份文档，单份最大 20 MiB，结果可导出为 JSON 或 CSV。</span></p></article></div></section>
+<article><span>03</span><h3><span data-en="Batch reports">批量报告</span></h3><p><span data-en="Up to 10 documents, 20 MiB each, with a 50 MiB limit for the entire request. Export JSON or CSV.">每批最多 10 份，单份最大 20 MiB，整个请求上限 50 MiB。结果可导出 JSON 或 CSV。</span></p></article></div></section>
+<aside id="quick-answer" aria-labelledby="quick-question">
+<h2 id="quick-question"><span data-en="Can the local tool take three 18 MiB DOCX files at once?">三份各 18 MiB 的 DOCX 能一次提交给本机工具吗？</span></h2>
+<p><span data-en="No. Together they use 54 MiB, above the 50 MiB request limit. The local tool accepts at most 10 files per batch and 20 MiB per file. Allow for form overhead. This website is a demo and accepts no uploads.">不能。三份共 54 MiB，已超过单次请求 50 MiB 的上限。本机工具每批最多 10 份，每份不超过 20 MiB。请求还包含表单数据，分批时要留出余量。网页仅演示，不接收论文。</span></p>
+<div class="guide-links"><a href="https://github.com/AIPMAndy/GoodPaper/blob/main/goodpaper_mvp/upload_guard.py"><span data-en="Source limits">输入限制源码</span></a> <a href="https://github.com/AIPMAndy/GoodPaper/blob/main/README.md"><span data-en="Usage notes (ZH)">使用说明</span></a> <a href="#install"><span data-en="Local setup">本地运行</span></a> <a href="llms.txt"><span data-en="Reading guide (ZH)">检索说明</span></a> <a href="guide.json"><span data-en="Read-only JSON">机器可读 JSON</span></a></div>
+</aside>
 <section id="install" class="block split"><div><span class="edition">LOCAL SETUP</span><h2><span data-en="Run on your computer">在本机运行</span></h2>
 <p><span data-en="Install Git and Python 3.10–3.12, then run the commands in a terminal. After startup, open">准备好 Git 和 Python 3.10–3.12，在终端执行对应命令。启动后用浏览器访问</span> <code>http://127.0.0.1:8787</code></p>
 <p><span data-en="The local interface requires no extra FastAPI installation. A CLI is also available. Keep the server private.">本机网页无需额外安装 FastAPI，也可以直接使用命令行。请勿把服务暴露到公网。</span></p>

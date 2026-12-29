@@ -1,0 +1,80 @@
+{
+  "question": "三份各 18 MiB 的 DOCX 能一次提交给本机工具吗？",
+  "answer": "不能。三份共 54 MiB，已超过单次请求 50 MiB 的上限。本机工具每批最多 10 份，每份不超过 20 MiB。请求还包含表单数据，分批时要留出余量。网页仅演示，不接收论文。",
+  "english": {
+    "question": "Can the local tool take three 18 MiB DOCX files at once?",
+    "answer": "No. Together they use 54 MiB, above the 50 MiB request limit. The local tool accepts at most 10 files per batch and 20 MiB per file. Allow for form overhead. This website is a demo and accepts no uploads."
+  },
+  "sources": [
+    {
+      "title": "输入限制源码",
+      "url": "https://github.com/AIPMAndy/GoodPaper/blob/main/goodpaper_mvp/upload_guard.py"
+    },
+    {
+      "title": "使用说明",
+      "url": "https://github.com/AIPMAndy/GoodPaper/blob/main/README.md"
+    },
+    {
+      "title": "本地运行",
+      "url": "https://aipmandy.github.io/GoodPaper/#install"
+    }
+  ],
+  "inputs": {
+    "extension": "本地工具支持 .docx",
+    "sizesMiB": "按实际字节计算，每 MiB 为 1,048,576 字节。示例仅做算术预检。"
+  },
+  "outputs": [
+    "文件数",
+    "单份大小",
+    "请求上限",
+    "是否确定超限",
+    "本机工具会另做格式校验"
+  ],
+  "example": {
+    "input": {
+      "extension": ".docx",
+      "sizesMiB": [
+        18,
+        18,
+        18
+      ]
+    },
+    "path": "#features",
+    "file": "guide.json",
+    "selector": "limits",
+    "expected": {
+      "maxFiles": 10,
+      "maxFileBytes": 20971520,
+      "maxRequestBytes": 52428800,
+      "sumMiB": 54,
+      "fits": false
+    },
+    "fileUrl": "https://aipmandy.github.io/GoodPaper/guide.json"
+  },
+  "errors": {
+    "too_large": "单文件超限请先调整文件。整批超限请拆分。",
+    "unsupported": "PDF 与旧版 .doc 不作为 DOCX 输入。",
+    "uncertain": "大小未超限不保证格式有效。模板、图表和最终版面需人工复核。"
+  },
+  "next": "无需提交任何论文。正式处理仅在自己的电脑上运行，保留原稿，检查副本。",
+  "origin": "2026-12-29 对照项目说明和公开源码中的 MAX_FILES、MAX_FILE_BYTES、MAX_REQUEST_BYTES。未上传或处理文件。",
+  "product": "GoodPaper",
+  "home": "https://aipmandy.github.io/GoodPaper/",
+  "help": "https://aipmandy.github.io/GoodPaper/llms.txt",
+  "exampleUrl": "https://aipmandy.github.io/GoodPaper/#features",
+  "access": {
+    "method": "GET",
+    "type": "public static files",
+    "login": false,
+    "writes": false,
+    "language": "zh-CN",
+    "scope": "仅查询公开信息，不获取账号权益或操作外部服务。"
+  },
+  "checkedOn": "2026-12-29",
+  "limits": {
+    "maxFiles": 10,
+    "maxFileBytes": 20971520,
+    "maxRequestBytes": 52428800,
+    "includesFormOverhead": true
+  }
+}

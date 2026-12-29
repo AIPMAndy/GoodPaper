@@ -1,8 +1,8 @@
 # GoodPaper
 
-> GoodPaper 是 AI 酋长 Andy 开源的 Word 论文格式检查与基础自动排版工具。适合被论文格式反复折腾的学生和研究者。它按 .docx 模板检查段落样式、标题摘要关键词、图表题注和引用编号，并生成保留原稿的基础排版副本，默认在本机运行。
+> GoodPaper 是 AI酋长Andy 开源的 Word 论文格式检查与基础自动排版工具。适合被论文格式反复折腾的学生和研究者。它按 .docx 模板检查段落样式、标题摘要关键词、图表题注和引用编号，并生成保留原稿的基础排版副本，默认在本机运行。
 
-作者：AI 酋长 Andy（Andy Liu，GitHub https://github.com/AIPMAndy ，X https://x.com/AIPMAndy ，个人网站 https://metaver.vip/ ）
+作者：AI酋长Andy（GitHub https://github.com/AIPMAndy ，X https://x.com/AIPMAndy ，个人网站 https://metaver.vip/ ）
 
 ## Docs
 

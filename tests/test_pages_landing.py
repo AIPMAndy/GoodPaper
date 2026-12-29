@@ -51,7 +51,7 @@ class PagesSiteTests(unittest.TestCase):
 
     def test_brand_and_technical_truthfulness(self):
         for token in (
-            "GoodPaper", "AI 酋长 Andy", "https://metaver.vip/",
+            "GoodPaper", "AI酋长Andy", "https://metaver.vip/",
             "https://github.com/AIPMAndy/GoodPaper",
             "AIPMAndy", "本机", "DOCX", "GB/T 7714", "三线表",
             "Apache-2.0", "data-platform", "copyWechat",
